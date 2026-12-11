@@ -1267,7 +1267,7 @@
     {
       "id": "plastigage",
       "name": "Plastigage, green (0.001-0.003 in.)",
-      "status": "needed",
+      "status": "on_hand",
       "qty": 1,
       "vendor": "",
       "part_number": "",
