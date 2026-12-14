@@ -5,7 +5,7 @@
   "status": "active",
   "goal": "Replace the leaking rear main seal and refresh the bottom end (new main and rod bearings, water pump, timing cover) without a full rebuild, then put the engine back in the car.",
   "summary": "The 1968 302 (from a Fairlane) leaked at the rear main. A previous owner had siliconed the upper seal half into the block, so the crank has to come out. A chip also broke off the rear of the block while the old seal was being punched out. The engine is already out of the car (the C4 stays in) and torn down on a stand, waiting on parts. Heads, pistons, rods and cam stay in; cam timing returns exactly by going back together dot to dot. Since the crank is out anyway, the job grew to include new bearings, a water pump and a timing cover. On Oct 30 the crank was turned a couple of times with the chain off; a compression or leak-down test after reassembly will confirm no valves were bent. Merged from two chats: an earlier one (engine pull, chipped block) and a later one (bottom end).",
-  "next_step": "Measure the journals when the micrometer arrives (including the middles, and both halves of the rear rod journal). Order now: standard main and rod bearings (keep sealed until the readings confirm), timing cover, water pump, oil pump intermediate shaft, damper bolt, oil, filter and coolant.",
+  "next_step": "Order .010-under main and rod bearings, plus the timing cover, water pump, oil pump intermediate shaft, damper bolt, oil, filter and coolant. Meanwhile: knock down the crank burrs and clean it, clean the seal grooves, sand the JB Weld.",
   "started": "2026-10-20",
   "updated": "2026-11-13",
   "links": [
@@ -541,9 +541,9 @@
         {
           "id": "measure-journals",
           "text": "Zero the micrometer on the 2 in. standard; measure each journal at both ends (taper) and 90 degrees apart (out-of-round)",
-          "detail": "Waiting on the micrometer. Mains about 2.249 in., rods about 2.123 in. Log the readings in the work log.",
-          "done": false,
-          "done_date": null,
+          "detail": "All 5 mains 2.2390 and all 4 rod journals 2.1150 at every spot and angle (mic reads about 0.0003-0.0005 high on the 2 in. standard). See the work log.",
+          "done": true,
+          "done_date": "2026-12-14",
           "est_min": 90,
           "est_guess": true,
           "needs_parts": [
@@ -557,9 +557,9 @@
         {
           "id": "measure-journal-middles",
           "text": "Also measure the middle of every journal, both directions (barrel-wear check: middle bigger than the ends by more than 0.0005 in. is a problem)",
-          "detail": "Added after the #8 rod shell showed center-band wear.",
-          "done": false,
-          "done_date": null,
+          "detail": "Middles match the ends: no barrel wear.",
+          "done": true,
+          "done_date": "2026-12-14",
           "est_min": 20,
           "est_guess": true,
           "needs_parts": [
@@ -573,9 +573,9 @@
         {
           "id": "measure-rear-rod-journal-halves",
           "text": "Rear rod journal: measure #8's half and #4's half separately (front, middle, rear; two directions). More than 0.0005 in. difference, or under 2.1228 in., means a machine shop",
-          "detail": "The #8 rod's shell wore through to copper while #4's looks normal. The journal passed a fingernail test.",
-          "done": false,
-          "done_date": null,
+          "detail": "Both halves read 2.1150: no difference, so the journal didn't cause #8's wear.",
+          "done": true,
+          "done_date": "2026-12-14",
           "est_min": 20,
           "est_guess": true,
           "needs_parts": [
@@ -589,9 +589,9 @@
         {
           "id": "decide-bearing-size",
           "text": "Decide: standard-size bearings, undersize bearings, or a machine shop",
-          "detail": "Waiting on the measurements.",
-          "done": false,
-          "done_date": null,
+          "detail": ".010 under mains and rods. The crank is stamped 010. Rods measure about 0.001 in. big for .010 bearings, so Plastigage every rod.",
+          "done": true,
+          "done_date": "2026-12-14",
           "est_min": 30,
           "est_guess": true,
           "needs_parts": [],
@@ -619,7 +619,7 @@
       "id": "bearings",
       "title": "Main and rod bearings",
       "status": "blocked",
-      "blocked_by": "Journal measurements (micrometer arriving tomorrow).",
+      "blocked_by": "Bearings not ordered yet: .010 under, mains and rods.",
       "goal": "New main and rod bearings installed with healthy oil clearance and endplay.",
       "summary": "Replacing all main and rod bearings; size depends on the micrometer readings. #3 main is the thrust bearing.",
       "files": [
@@ -702,6 +702,18 @@
           "needs_tools": [
             "torque-wrench"
           ],
+          "confirm": false
+        },
+        {
+          "id": "rod-clearance-decision",
+          "text": "If any rod Plastigages under 0.001 in. (strip wider than the 0.001 mark): pull the crank and have a machine shop polish the rod journals to 2.1128-2.1136",
+          "detail": "Rod journals measure about 2.115, roughly 0.001 in. bigger than the .010 size, so .010 bearings may run tight.",
+          "done": false,
+          "done_date": null,
+          "est_min": 30,
+          "est_guess": true,
+          "needs_parts": [],
+          "needs_tools": [],
           "confirm": false
         },
         {
@@ -1146,9 +1158,9 @@
         {
           "id": "confirm-micrometer-set",
           "text": "Confirm the micrometer set has a vernier scale (0.0001 in.) and a 2 in. standard",
-          "detail": "",
-          "done": false,
-          "done_date": null,
+          "detail": "Vernier reads 0.0001 in.; 2 in. standard included.",
+          "done": true,
+          "done_date": "2026-12-14",
           "est_min": 15,
           "est_guess": true,
           "needs_parts": [
@@ -1209,7 +1221,7 @@
     {
       "id": "micrometer",
       "name": "Outside micrometer set, 0-3 in.",
-      "status": "ordered",
+      "status": "on_hand",
       "qty": 1,
       "vendor": "Summit Racing",
       "part_number": "SUM-900014",
@@ -1358,7 +1370,7 @@
       "part_number": "",
       "price": null,
       "url": "",
-      "notes": "Standard size: no undersize stamps on the old main shells, and the rear rod journal looks healthy. Order now; keep the boxes sealed until the micrometer readings confirm."
+      "notes": ".010 under: confirmed by the crank stamp and the micrometer (all mains 2.2390). Order now."
     },
     {
       "id": "rod-bearings",
@@ -1369,7 +1381,7 @@
       "part_number": "",
       "price": null,
       "url": "",
-      "notes": "Standard size: no undersize stamps on the old main shells, and the rear rod journal looks healthy. Order now; keep the boxes sealed until the micrometer readings confirm."
+      "notes": ".010 under. Rod journals measure about 2.115, roughly 0.001 in. big for this size, so Plastigage every rod."
     },
     {
       "id": "water-pump",
@@ -1462,7 +1474,7 @@
     {
       "id": "micrometer-standard",
       "name": "2 in. micrometer standard",
-      "status": "needed",
+      "status": "on_hand",
       "qty": 1,
       "vendor": "",
       "part_number": "",
@@ -1537,8 +1549,8 @@
     {
       "id": "micrometer-tool",
       "name": "2-3 in. outside micrometer",
-      "status": "needed",
-      "notes": "On order (see the micrometer part). Must read 0.0001 in.; calipers aren't accurate enough."
+      "status": "have",
+      "notes": "On hand (the micrometer set). Reads 0.0001 in.; reads about 0.0003-0.0005 high on the 2 in. standard."
     },
     {
       "id": "plastigage-tool",
@@ -1759,6 +1771,22 @@
       "min": 45,
       "max": 55,
       "notes": "Reinstall reference from the earlier chat; unverified, check a shop manual"
+    },
+    {
+      "item": "Main journal diameter (.010 under)",
+      "value": "2.2382-2.2390",
+      "unit": "in.",
+      "min": 2.2382,
+      "max": 2.239,
+      "notes": "This crank is ground .010 under. Motors Manual figures (standard rods 2.1228-2.1236; .010 under 2.1128-2.1136), as quoted on the Fordification forum; standard minus .010 for the mains."
+    },
+    {
+      "item": "Rod journal diameter (.010 under)",
+      "value": "2.1128-2.1136",
+      "unit": "in.",
+      "min": 2.1128,
+      "max": 2.1136,
+      "notes": "Motors Manual figures (standard rods 2.1228-2.1236; .010 under 2.1128-2.1136), as quoted on the Fordification forum; standard minus .010 for the mains."
     }
   ],
   "decisions": [
@@ -1830,6 +1858,10 @@
       "date": "2026-10-20",
       "text": "Obsolete, kept for the record: earlier chat judged the crank didn't need to come out for the seal job (mirror-and-feel on the upper bore). Superseded: the upper seal half is stuck, so the crank is out. (Date approximate; earlier chat.)",
       "date_approx": true
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Rod journals measure about 2.115, roughly 0.001 in. bigger than the .010-under size. Instead of sending the crank to a machine shop first, order .010-under rod bearings (the right size either way) and Plastigage every rod; go to a shop for a polish only if a rod reads under 0.001 in."
     }
   ],
   "open_questions": [

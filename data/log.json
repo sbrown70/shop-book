@@ -1148,7 +1148,7 @@
       "subproject": "bearings",
       "area": "engine",
       "title": "No undersize stamps on the main bearing shells",
-      "text": "Every main shell back is unmarked: no .010, .020 or similar undersize number. The front main shell reads \"DAB 87 / 7601 CAP-U / 5-23 C1 / 7-23 D49\" (codes not decoded). The crank was likely never ground, so standard-size bearings are the expected order, pending micrometer readings.",
+      "text": "Every main shell back is unmarked: no .010, .020 or similar undersize number. The front main shell reads \"DAB 87 / 7601 CAP-U / 5-23 C1 / 7-23 D49\" (codes not decoded). The crank was likely never ground, so standard-size bearings are the expected order, pending micrometer readings.\n\n**Correction (later the same day):** the crank is stamped \"010\" on a counterweight and the mains measure .010 under, so it was ground after all. The shells just weren't marked in a readable way. See the journal measurements entry.",
       "measurements": [
         {
           "what": "Undersize stamp",
@@ -1253,6 +1253,138 @@
       "photos": [
         "files/photos/2026/2026-12-14-rear-rod-journal.jpg"
       ],
+      "cost": null,
+      "odometer": null,
+      "task": null
+    },
+    {
+      "id": "2026-12-14-crank-stamped-010",
+      "date": "2026-12-14",
+      "kind": "finding",
+      "project": "engine-302",
+      "subproject": "crank",
+      "area": "engine",
+      "title": "Crank is stamped 010: ground .010 under",
+      "text": "Found \"010\" stamped on a counterweight: the crank was ground .010 under by a previous machine shop, even though the old bearing shells carry no readable undersize mark.",
+      "measurements": [],
+      "photos": [
+        "files/photos/2026/2026-12-14-crank-010-stamp.jpg"
+      ],
+      "cost": null,
+      "odometer": null,
+      "task": null
+    },
+    {
+      "id": "2026-12-14-journal-measurements",
+      "date": "2026-12-14",
+      "kind": "measurement",
+      "project": "engine-302",
+      "subproject": "crank",
+      "area": "engine",
+      "title": "Crank journals measured: mains .010 under, rods 2.115",
+      "text": "Measured with the 2-3 in. micrometer, every journal at front, middle and rear in two directions.\n\n- **Mains:** all five read 2.2390 everywhere, the top of the .010-under range.\n- **Rods:** all four read 2.1150 everywhere, no matter how the mic was rocked or squared. That's about 0.001 in. bigger than the .010-under range (2.1128-2.1136) and about 0.008 in. under standard.\n- **Taper, out-of-round and barrel wear:** none measurable. The #4 and #8 halves of the rear rod journal read the same.\n- **Zero check:** on the 2 in. standard the mic reads about 0.0003-0.0005 high (estimated from a photo), so the true sizes are roughly 2.2386 and 2.1146.\n\nDecision: .010-under mains and rods, and Plastigage every rod. If a rod reads under 0.001 in., the crank goes for a polish.",
+      "measurements": [
+        {
+          "what": "Diameter",
+          "location": "Main 1",
+          "value": 2.239,
+          "unit": "in.",
+          "spec_ref": "Main journal diameter (.010 under)",
+          "min": null,
+          "max": null
+        },
+        {
+          "what": "Diameter",
+          "location": "Main 2",
+          "value": 2.239,
+          "unit": "in.",
+          "spec_ref": "Main journal diameter (.010 under)",
+          "min": null,
+          "max": null
+        },
+        {
+          "what": "Diameter",
+          "location": "Main 3",
+          "value": 2.239,
+          "unit": "in.",
+          "spec_ref": "Main journal diameter (.010 under)",
+          "min": null,
+          "max": null
+        },
+        {
+          "what": "Diameter",
+          "location": "Main 4",
+          "value": 2.239,
+          "unit": "in.",
+          "spec_ref": "Main journal diameter (.010 under)",
+          "min": null,
+          "max": null
+        },
+        {
+          "what": "Diameter",
+          "location": "Main 5",
+          "value": 2.239,
+          "unit": "in.",
+          "spec_ref": "Main journal diameter (.010 under)",
+          "min": null,
+          "max": null
+        },
+        {
+          "what": "Diameter",
+          "location": "Rod journal 1",
+          "value": 2.115,
+          "unit": "in.",
+          "spec_ref": "Rod journal diameter (.010 under)",
+          "min": null,
+          "max": null
+        },
+        {
+          "what": "Diameter",
+          "location": "Rod journal 2",
+          "value": 2.115,
+          "unit": "in.",
+          "spec_ref": "Rod journal diameter (.010 under)",
+          "min": null,
+          "max": null
+        },
+        {
+          "what": "Diameter",
+          "location": "Rod journal 3",
+          "value": 2.115,
+          "unit": "in.",
+          "spec_ref": "Rod journal diameter (.010 under)",
+          "min": null,
+          "max": null
+        },
+        {
+          "what": "Diameter",
+          "location": "Rod journal 4",
+          "value": 2.115,
+          "unit": "in.",
+          "spec_ref": "Rod journal diameter (.010 under)",
+          "min": null,
+          "max": null
+        },
+        {
+          "what": "Taper, out-of-round, barrel",
+          "location": "all journals",
+          "value": "none measurable",
+          "unit": "",
+          "spec_ref": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "what": "#4 half vs #8 half",
+          "location": "rear rod journal",
+          "value": "no difference",
+          "unit": "",
+          "spec_ref": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "photos": [],
       "cost": null,
       "odometer": null,
       "task": null
