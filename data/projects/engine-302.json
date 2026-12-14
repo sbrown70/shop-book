@@ -5,7 +5,7 @@
   "status": "active",
   "goal": "Replace the leaking rear main seal and refresh the bottom end (new main and rod bearings, water pump, timing cover) without a full rebuild, then put the engine back in the car.",
   "summary": "The 1968 302 (from a Fairlane) leaked at the rear main. A previous owner had siliconed the upper seal half into the block, so the crank has to come out. A chip also broke off the rear of the block while the old seal was being punched out. The engine is already out of the car (the C4 stays in) and torn down on a stand, waiting on parts. Heads, pistons, rods and cam stay in; cam timing returns exactly by going back together dot to dot. Since the crank is out anyway, the job grew to include new bearings, a water pump and a timing cover. On Oct 30 the crank was turned a couple of times with the chain off; a compression or leak-down test after reassembly will confirm no valves were bent. Merged from two chats: an earlier one (engine pull, chipped block) and a later one (bottom end).",
-  "next_step": "Measure the journals when the micrometer arrives (including the middles, and both halves of the rear rod journal) and check the #8 rod bore. Order now: standard main and rod bearings (keep sealed until the readings confirm), timing cover, water pump, oil pump intermediate shaft, damper bolt, oil, filter and coolant.",
+  "next_step": "Measure the journals when the micrometer arrives (including the middles, and both halves of the rear rod journal). Order now: standard main and rod bearings (keep sealed until the readings confirm), timing cover, water pump, oil pump intermediate shaft, damper bolt, oil, filter and coolant.",
   "started": "2026-10-20",
   "updated": "2026-11-13",
   "links": [
@@ -619,7 +619,7 @@
       "id": "bearings",
       "title": "Main and rod bearings",
       "status": "blocked",
-      "blocked_by": "Journal measurements (micrometer arriving tomorrow) and the #8 rod bore check.",
+      "blocked_by": "Journal measurements (micrometer arriving tomorrow).",
       "goal": "New main and rod bearings installed with healthy oil clearance and endplay.",
       "summary": "Replacing all main and rod bearings; size depends on the micrometer readings. #3 main is the thrust bearing.",
       "files": [
@@ -659,16 +659,17 @@
         {
           "id": "check-rod8-bore",
           "text": "Check the #8 rod's big-end bore: cap torqued 19-24 ft-lb, no shells, measured in 3 directions and compared with the #4 rod. Out of round, or more than about 0.0005 in. different from #4, means a machine shop",
-          "detail": "Its old shell wore through to copper. Rod and cap stamps match and are on the same side; the shell backs show no polishing. Measuring method (telescoping gauge or a shop) still to decide.",
-          "done": false,
-          "done_date": null,
+          "detail": "Skipped by the owner's choice: the rod and cap stamps match, the shell backs are clean and the journal is smooth. Relying on Plastigage of #8 at assembly instead. If #8 reads out of spec there, revisit (telescoping gauge or machine shop).",
+          "done": true,
+          "done_date": "2026-12-14",
           "est_min": 45,
           "est_guess": true,
           "needs_parts": [],
           "needs_tools": [
             "torque-wrench"
           ],
-          "confirm": false
+          "confirm": false,
+          "skipped": true
         },
         {
           "id": "plastigage-bearings",
@@ -689,7 +690,7 @@
         },
         {
           "id": "plastigage-rod8",
-          "text": "Plastigage the #8 rod at assembly, whatever else gets checked",
+          "text": "Plastigage the #8 rod at assembly; out of spec means stop and check the rod bore before going further",
           "detail": "Its old shell wore through to copper.",
           "done": false,
           "done_date": null,
