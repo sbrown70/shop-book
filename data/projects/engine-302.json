@@ -706,7 +706,7 @@
         },
         {
           "id": "rod-clearance-decision",
-          "text": "If any rod Plastigages under 0.001 in. (strip wider than the 0.001 mark): pull the crank and have a machine shop polish the rod journals to 2.1128-2.1136",
+          "text": "If any rod Plastigages clearly wider than the 0.001 mark (Ford's minimum rod clearance is 0.0008 in.): pull the crank and have a machine shop polish the rod journals to 2.1128-2.1136",
           "detail": "Rod journals measure about 2.115, roughly 0.001 in. bigger than the .010 size, so .010 bearings may run tight.",
           "done": false,
           "done_date": null,
@@ -732,7 +732,7 @@
         },
         {
           "id": "check-endplay",
-          "text": "Check crank endplay: 0.004-0.008 in. (0.012 max)",
+          "text": "Check crank endplay: 0.004-0.010 in. (Ford, 1966 289)",
           "detail": "",
           "done": false,
           "done_date": null,
@@ -1688,11 +1688,11 @@
     },
     {
       "item": "Crank endplay",
-      "value": "0.004-0.008",
+      "value": "0.004-0.010",
       "unit": "in.",
       "min": 0.004,
-      "max": 0.008,
-      "notes": "0.012 max"
+      "max": 0.01,
+      "notes": "Motors Manual (owner's copy), Ford pistons/pins/rings/crankshaft & bearings table, 1966 8-289 row; the 1968 302 shares the 289's crank journal sizes. Previously 0.004-0.008 (0.012 max) from an earlier chat."
     },
     {
       "item": "Main and rod oil clearance (used engine)",
@@ -1700,7 +1700,23 @@
       "unit": "in.",
       "min": 0.001,
       "max": 0.002,
-      "notes": "Replace bearings over 0.0025; rule of thumb"
+      "notes": "Replace bearings over 0.0025; rule of thumb. Ford's own figures are in the two '(Ford)' clearance specs."
+    },
+    {
+      "item": "Rod bearing clearance (Ford)",
+      "value": "0.0008-0.0026",
+      "unit": "in.",
+      "min": 0.0008,
+      "max": 0.0026,
+      "notes": "Motors Manual (owner's copy), Ford pistons/pins/rings/crankshaft & bearings table, 1966 8-289 row; the 1968 302 shares the 289's crank journal sizes. Green Plastigage can't read below 0.001: a strip right at the 0.001 mark is fine; clearly wider is too tight."
+    },
+    {
+      "item": "Main bearing clearance (Ford)",
+      "value": "0.0005-0.0015",
+      "unit": "in.",
+      "min": 0.0005,
+      "max": 0.0015,
+      "notes": "Motors Manual (owner's copy), Ford pistons/pins/rings/crankshaft & bearings table, 1966 8-289 row; the 1968 302 shares the 289's crank journal sizes."
     },
     {
       "item": "Rod side clearance",
@@ -1712,15 +1728,19 @@
     },
     {
       "item": "Main journal diameter",
-      "value": "about 2.249",
+      "value": "2.2482-2.2490",
       "unit": "in.",
-      "notes": "Approximate standard size"
+      "notes": "Standard size. Motors Manual (owner's copy), Ford pistons/pins/rings/crankshaft & bearings table, 1966 8-289 row; the 1968 302 shares the 289's crank journal sizes. This crank is ground .010 under; see the .010 spec.",
+      "min": 2.2482,
+      "max": 2.249
     },
     {
       "item": "Rod journal diameter",
-      "value": "about 2.123",
+      "value": "2.1228-2.1236",
       "unit": "in.",
-      "notes": "Approximate standard size"
+      "notes": "Standard size. Motors Manual (owner's copy), Ford pistons/pins/rings/crankshaft & bearings table, 1966 8-289 row; the 1968 302 shares the 289's crank journal sizes. This crank is ground .010 under; see the .010 spec.",
+      "min": 2.1228,
+      "max": 2.1236
     },
     {
       "item": "Journal taper / out-of-round",
@@ -1778,7 +1798,7 @@
       "unit": "in.",
       "min": 2.2382,
       "max": 2.239,
-      "notes": "This crank is ground .010 under. Motors Manual figures (standard rods 2.1228-2.1236; .010 under 2.1128-2.1136), as quoted on the Fordification forum; standard minus .010 for the mains."
+      "notes": "This crank is ground .010 under. Standard size minus .010; standard sizes from the Motors Manual (owner's copy), Ford pistons/pins/rings/crankshaft & bearings table, 1966 8-289 row; the 1968 302 shares the 289's crank journal sizes."
     },
     {
       "item": "Rod journal diameter (.010 under)",
@@ -1786,7 +1806,7 @@
       "unit": "in.",
       "min": 2.1128,
       "max": 2.1136,
-      "notes": "Motors Manual figures (standard rods 2.1228-2.1236; .010 under 2.1128-2.1136), as quoted on the Fordification forum; standard minus .010 for the mains."
+      "notes": "This crank is ground .010 under. Standard size minus .010; standard sizes from the Motors Manual (owner's copy), Ford pistons/pins/rings/crankshaft & bearings table, 1966 8-289 row; the 1968 302 shares the 289's crank journal sizes."
     }
   ],
   "decisions": [
@@ -1950,6 +1970,10 @@
     {
       "title": "ThirdGen.org: crank polishing",
       "url": "https://www.thirdgen.org/forums/tech-general-engine/164618-crank-polishing.html"
+    },
+    {
+      "title": "Motors Manual (owner's copy): Ford pistons, pins, rings, crankshaft & bearings specs, 1966 289",
+      "url": ""
     }
   ]
 }
