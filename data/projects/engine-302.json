@@ -5,7 +5,7 @@
   "status": "active",
   "goal": "Replace the leaking rear main seal and refresh the bottom end (new main and rod bearings, water pump, timing cover) without a full rebuild, then put the engine back in the car.",
   "summary": "The 1968 302 (from a Fairlane) leaked at the rear main. A previous owner had siliconed the upper seal half into the block, so the crank has to come out. A chip also broke off the rear of the block while the old seal was being punched out. The engine is already out of the car (the C4 stays in) and torn down on a stand, waiting on parts. Heads, pistons, rods and cam stay in; cam timing returns exactly by going back together dot to dot. Since the crank is out anyway, the job grew to include new bearings, a water pump and a timing cover. On Oct 30 the crank was turned a couple of times with the chain off; a compression or leak-down test after reassembly will confirm no valves were bent. Merged from two chats: an earlier one (engine pull, chipped block) and a later one (bottom end).",
-  "next_step": "When the micrometer arrives, measure the journals, then order bearings, a water pump and a new timing cover (the old one is cracked). Meanwhile: sand the JB Weld repair and clean the old seal and silicone out of the grooves.",
+  "next_step": "Measure the journals when the micrometer arrives (including the middles, and both halves of the rear rod journal) and check the #8 rod bore. Order now: standard main and rod bearings (keep sealed until the readings confirm), timing cover, water pump, oil pump intermediate shaft, damper bolt, oil, filter and coolant.",
   "started": "2026-10-20",
   "updated": "2026-11-13",
   "links": [
@@ -555,6 +555,38 @@
           "confirm": false
         },
         {
+          "id": "measure-journal-middles",
+          "text": "Also measure the middle of every journal, both directions (barrel-wear check: middle bigger than the ends by more than 0.0005 in. is a problem)",
+          "detail": "Added after the #8 rod shell showed center-band wear.",
+          "done": false,
+          "done_date": null,
+          "est_min": 20,
+          "est_guess": true,
+          "needs_parts": [
+            "micrometer"
+          ],
+          "needs_tools": [
+            "micrometer-tool"
+          ],
+          "confirm": false
+        },
+        {
+          "id": "measure-rear-rod-journal-halves",
+          "text": "Rear rod journal: measure #8's half and #4's half separately (front, middle, rear; two directions). More than 0.0005 in. difference, or under 2.1228 in., means a machine shop",
+          "detail": "The #8 rod's shell wore through to copper while #4's looks normal. The journal passed a fingernail test.",
+          "done": false,
+          "done_date": null,
+          "est_min": 20,
+          "est_guess": true,
+          "needs_parts": [
+            "micrometer"
+          ],
+          "needs_tools": [
+            "micrometer-tool"
+          ],
+          "confirm": false
+        },
+        {
           "id": "decide-bearing-size",
           "text": "Decide: standard-size bearings, undersize bearings, or a machine shop",
           "detail": "Waiting on the measurements.",
@@ -569,9 +601,9 @@
         {
           "id": "check-bearing-shells",
           "text": "Check the bearing shells that rode on the nicked journals for embedded debris or deep scoring",
-          "detail": "",
-          "done": false,
-          "done_date": null,
+          "detail": "No undersize stamps on the main shells. #8 rod shell worn through to copper in a center band (both halves); #4 rod on the same journal shows normal gray wear. See the work log for Dec 14.",
+          "done": true,
+          "done_date": "2026-12-14",
           "est_min": 30,
           "est_guess": true,
           "needs_parts": [],
@@ -587,7 +619,7 @@
       "id": "bearings",
       "title": "Main and rod bearings",
       "status": "blocked",
-      "blocked_by": "Journal measurements. The micrometer is ordered and on its way.",
+      "blocked_by": "Journal measurements (micrometer arriving tomorrow) and the #8 rod bore check.",
       "goal": "New main and rod bearings installed with healthy oil clearance and endplay.",
       "summary": "Replacing all main and rod bearings; size depends on the micrometer readings. #3 main is the thrust bearing.",
       "files": [
@@ -625,6 +657,20 @@
           "confirm": false
         },
         {
+          "id": "check-rod8-bore",
+          "text": "Check the #8 rod's big-end bore: cap torqued 19-24 ft-lb, no shells, measured in 3 directions and compared with the #4 rod. Out of round, or more than about 0.0005 in. different from #4, means a machine shop",
+          "detail": "Its old shell wore through to copper. Rod and cap stamps match and are on the same side; the shell backs show no polishing. Measuring method (telescoping gauge or a shop) still to decide.",
+          "done": false,
+          "done_date": null,
+          "est_min": 45,
+          "est_guess": true,
+          "needs_parts": [],
+          "needs_tools": [
+            "torque-wrench"
+          ],
+          "confirm": false
+        },
+        {
           "id": "plastigage-bearings",
           "text": "Plastigage the mains and at least a couple of rods",
           "detail": "0.001-0.002 in. is healthy for a stock engine; replace over 0.0025 in.",
@@ -637,6 +683,22 @@
           ],
           "needs_tools": [
             "plastigage-tool",
+            "torque-wrench"
+          ],
+          "confirm": false
+        },
+        {
+          "id": "plastigage-rod8",
+          "text": "Plastigage the #8 rod at assembly, whatever else gets checked",
+          "detail": "Its old shell wore through to copper.",
+          "done": false,
+          "done_date": null,
+          "est_min": 15,
+          "est_guess": true,
+          "needs_parts": [
+            "plastigage"
+          ],
+          "needs_tools": [
             "torque-wrench"
           ],
           "confirm": false
@@ -1295,7 +1357,7 @@
       "part_number": "",
       "price": null,
       "url": "",
-      "notes": "Order after measuring the crank; size per micrometer."
+      "notes": "Standard size: no undersize stamps on the old main shells, and the rear rod journal looks healthy. Order now; keep the boxes sealed until the micrometer readings confirm."
     },
     {
       "id": "rod-bearings",
@@ -1306,7 +1368,7 @@
       "part_number": "",
       "price": null,
       "url": "",
-      "notes": "Order after measuring the crank; size per micrometer."
+      "notes": "Standard size: no undersize stamps on the old main shells, and the rear rod journal looks healthy. Order now; keep the boxes sealed until the micrometer readings confirm."
     },
     {
       "id": "water-pump",
@@ -1439,6 +1501,17 @@
       "price": null,
       "url": "",
       "notes": "Only if the chip took out part of the seal groove wall (older chat)."
+    },
+    {
+      "id": "coolant",
+      "name": "Coolant",
+      "status": "needed",
+      "qty": 1,
+      "vendor": "",
+      "part_number": "",
+      "price": null,
+      "url": "",
+      "notes": "The system gets drained when the water pump comes off."
     }
   ],
   "tools": [
@@ -1469,7 +1542,7 @@
     {
       "id": "plastigage-tool",
       "name": "Plastigage, green",
-      "status": "needed",
+      "status": "have",
       "notes": ""
     },
     {

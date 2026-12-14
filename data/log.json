@@ -1139,6 +1139,123 @@
       "text": "",
       "task": "passenger-front-parking-wiring/inspect-headlight-switch-terminals-for-heat",
       "auto": true
+    },
+    {
+      "id": "2026-12-14-main-shells-no-undersize",
+      "date": "2026-12-14",
+      "kind": "finding",
+      "project": "engine-302",
+      "subproject": "bearings",
+      "area": "engine",
+      "title": "No undersize stamps on the main bearing shells",
+      "text": "Every main shell back is unmarked: no .010, .020 or similar undersize number. The front main shell reads \"DAB 87 / 7601 CAP-U / 5-23 C1 / 7-23 D49\" (codes not decoded). The crank was likely never ground, so standard-size bearings are the expected order, pending micrometer readings.",
+      "measurements": [
+        {
+          "what": "Undersize stamp",
+          "location": "all main shell backs",
+          "value": "none",
+          "unit": "",
+          "spec_ref": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "photos": [
+        "files/photos/2026/2026-12-14-front-main-shell-back.jpg"
+      ],
+      "cost": null,
+      "odometer": null,
+      "task": "crank/check-bearing-shells"
+    },
+    {
+      "id": "2026-12-14-rod8-shell-worn-to-copper",
+      "date": "2026-12-14",
+      "kind": "finding",
+      "project": "engine-302",
+      "subproject": "bearings",
+      "area": "engine",
+      "title": "#8 rod bearing worn through to copper",
+      "text": "The #8 rod (rearmost, driver side) bearing is worn through the gray overlay to copper in a band down the middle, on both the rod half and the cap half. The #4 rod, which shares the rear rod journal, shows normal gray wear only. Center-band wear usually points to a barrel-shaped journal, an out-of-round rod bore, or long-term oiling trouble.",
+      "measurements": [
+        {
+          "what": "Shell face, rod and cap halves",
+          "location": "#8 rod",
+          "value": "worn to copper",
+          "unit": "",
+          "spec_ref": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "what": "Shell face",
+          "location": "#4 rod",
+          "value": "normal",
+          "unit": "",
+          "spec_ref": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "photos": [
+        "files/photos/2026/2026-12-14-rod8-bearing-worn-to-copper.jpg"
+      ],
+      "cost": null,
+      "odometer": null,
+      "task": null
+    },
+    {
+      "id": "2026-12-14-rear-rod-journal-checks",
+      "date": "2026-12-14",
+      "kind": "finding",
+      "project": "engine-302",
+      "subproject": "crank",
+      "area": "engine",
+      "title": "Rear rod journal and #8 rod pass visual checks",
+      "text": "Rear rod journal (rods #4 and #8): the line around the middle is smooth to a fingernail, so it's the normal witness line where the two rods meet. A suspected pit was debris that wiped off. No heat tint. The #8 rod and cap stamps match and are on the same side, and the backs of the #8 shells show no polishing and the tangs are fine. Still to do: micrometer on each half of the journal, and a bore check on the #8 rod.",
+      "measurements": [
+        {
+          "what": "Fingernail test across center line",
+          "location": "rear rod journal",
+          "value": "smooth",
+          "unit": "",
+          "spec_ref": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "what": "Heat tint",
+          "location": "rear rod journal",
+          "value": "none",
+          "unit": "",
+          "spec_ref": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "what": "Rod and cap stamps match, same side",
+          "location": "#8 rod",
+          "value": "pass",
+          "unit": "",
+          "spec_ref": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "what": "Shell backs, polishing or tang damage",
+          "location": "#8 rod",
+          "value": "pass",
+          "unit": "",
+          "spec_ref": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "photos": [
+        "files/photos/2026/2026-12-14-rear-rod-journal.jpg"
+      ],
+      "cost": null,
+      "odometer": null,
+      "task": null
     }
   ]
 }
