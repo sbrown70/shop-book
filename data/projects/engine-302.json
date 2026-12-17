@@ -5,7 +5,7 @@
   "status": "active",
   "goal": "Replace the leaking rear main seal and refresh the bottom end (new main and rod bearings, water pump, timing cover) without a full rebuild, then put the engine back in the car.",
   "summary": "The 1968 302 (from a Fairlane) leaked at the rear main. A previous owner had siliconed the upper seal half into the block, so the crank has to come out. A chip also broke off the rear of the block while the old seal was being punched out. The engine is already out of the car (the C4 stays in) and torn down on a stand, waiting on parts. Heads, pistons, rods and cam stay in; cam timing returns exactly by going back together dot to dot. Since the crank is out anyway, the job grew to include new bearings, a water pump and a timing cover. On Oct 30 the crank was turned a couple of times with the chain off; a compression or leak-down test after reassembly will confirm no valves were bent. Merged from two chats: an earlier one (engine pull, chipped block) and a later one (bottom end).",
-  "next_step": "Bearings, timing cover, water pump, bolts and priming tool arrive Dec 18-22. Still to buy: oil and filter (high-zinc), coolant, 400/600 wet/dry and crocus cloth; optional oil pump intermediate shaft and damper bolt. Meanwhile: knock down the crank burrs and clean it, clean the seal grooves, sand the JB Weld.",
+  "next_step": "Bearings, timing cover, water pump, bolts and priming tool arrive Dec 18-22. Still to buy: 400/600 wet/dry and crocus cloth; optional oil pump intermediate shaft and damper bolt. Meanwhile: knock down the crank burrs and clean it, clean the seal grooves, sand the JB Weld.",
   "started": "2026-10-20",
   "updated": "2026-12-17",
   "links": [
@@ -1382,13 +1382,13 @@
     {
       "id": "oil-filter-and-oil",
       "name": "Oil filter and oil",
-      "status": "needed",
+      "status": "on_hand",
       "qty": 1,
       "vendor": "",
       "part_number": "",
       "price": null,
       "url": "",
-      "notes": "Use high-zinc oil or a ZDDP additive (flat-tappet cam)."
+      "notes": "Owner has them (confirmed 2026-12-17); oil brand and zinc content not recorded. Use high-zinc oil or a ZDDP additive (flat-tappet cam)."
     },
     {
       "id": "main-bearings",
@@ -1558,13 +1558,13 @@
     {
       "id": "coolant",
       "name": "Coolant",
-      "status": "needed",
+      "status": "on_hand",
       "qty": 1,
       "vendor": "",
       "part_number": "",
       "price": null,
       "url": "",
-      "notes": "The system gets drained when the water pump comes off."
+      "notes": "Owner has it (confirmed 2026-12-17). The system gets drained when the water pump comes off."
     }
   ],
   "tools": [
