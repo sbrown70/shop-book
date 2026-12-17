@@ -1418,6 +1418,21 @@
       "cost": null,
       "odometer": null,
       "task": null
+    },
+    {
+      "id": "2026-12-17-summit-order-bearings-front",
+      "date": "2026-12-17",
+      "kind": "purchase",
+      "project": "engine-302",
+      "subproject": "ordering",
+      "area": "engine",
+      "title": "Ordered bearings, timing cover, water pump, bolts and priming tool",
+      "text": "Summit Racing order, ground shipping, estimated arrival Dec 18-22:\n\n- Clevite MS-590P-10 main bearings, .010 under: $78.99\n- Clevite CB-634P-10(8) rod bearings, .010 under, set of 8: $49.99\n- Scott Drake C5OZ-6019-B timing cover: $144.99\n- GMB 125-1420P water pump: $77.99\n- ARP 154-1504 timing cover and water pump bolt kit: $29.99\n- Melling PT11 oil pump priming tool: $25.99\n\nItems total $407.94 (tax and shipping not recorded).",
+      "measurements": [],
+      "photos": [],
+      "cost": 407.94,
+      "odometer": null,
+      "task": "ordering/order-after-measuring"
     }
   ]
 }

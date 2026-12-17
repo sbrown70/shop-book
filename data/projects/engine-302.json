@@ -5,7 +5,7 @@
   "status": "active",
   "goal": "Replace the leaking rear main seal and refresh the bottom end (new main and rod bearings, water pump, timing cover) without a full rebuild, then put the engine back in the car.",
   "summary": "The 1968 302 (from a Fairlane) leaked at the rear main. A previous owner had siliconed the upper seal half into the block, so the crank has to come out. A chip also broke off the rear of the block while the old seal was being punched out. The engine is already out of the car (the C4 stays in) and torn down on a stand, waiting on parts. Heads, pistons, rods and cam stay in; cam timing returns exactly by going back together dot to dot. Since the crank is out anyway, the job grew to include new bearings, a water pump and a timing cover. On Oct 30 the crank was turned a couple of times with the chain off; a compression or leak-down test after reassembly will confirm no valves were bent. Merged from two chats: an earlier one (engine pull, chipped block) and a later one (bottom end).",
-  "next_step": "Order Clevite .010-under bearings (MS-590P-10 mains, CB-634P-10(8) rods), the Scott Drake C5OZ-6019-B cover, GMB 125-1420P pump, ARP 154-1504 bolts and an oil pump priming tool, plus the oil pump intermediate shaft, damper bolt, oil, filter and coolant. Meanwhile: knock down the crank burrs and clean it, clean the seal grooves, sand the JB Weld.",
+  "next_step": "Bearings, timing cover, water pump, bolts and priming tool arrive Dec 18-22. Still to buy: oil and filter (high-zinc), coolant, 400/600 wet/dry and crocus cloth; optional oil pump intermediate shaft and damper bolt. Meanwhile: knock down the crank burrs and clean it, clean the seal grooves, sand the JB Weld.",
   "started": "2026-10-20",
   "updated": "2026-12-17",
   "links": [
@@ -619,7 +619,7 @@
       "id": "bearings",
       "title": "Main and rod bearings",
       "status": "blocked",
-      "blocked_by": "Bearings not ordered yet: .010 under, mains and rods.",
+      "blocked_by": "Bearings ordered from Summit 2026-12-17; arriving Dec 18-22.",
       "goal": "New main and rod bearings installed with healthy oil clearance and endplay.",
       "summary": "Replacing all main and rod bearings; size depends on the micrometer readings. #3 main is the thrust bearing.",
       "files": [
@@ -631,8 +631,8 @@
           "id": "order-bearings",
           "text": "Order main and rod bearings in the size the measurements call for",
           "detail": "Waiting on the micrometer.\n\nPicked: Clevite MS-590P-10 mains and CB-634P-10(8) rods. Alternatives: King MB529SI010 and CR804SI010.",
-          "done": false,
-          "done_date": null,
+          "done": true,
+          "done_date": "2026-12-17",
           "est_min": 15,
           "est_guess": true,
           "needs_parts": [
@@ -750,7 +750,7 @@
       "id": "front",
       "title": "Timing cover, water pump and timing set",
       "status": "blocked",
-      "blocked_by": "Water pump, timing cover and bolt kit picked but not ordered yet. The old cover is cracked, so a new one is required.",
+      "blocked_by": "Timing cover, water pump and bolts ordered from Summit 2026-12-17; arriving Dec 18-22.",
       "goal": "New timing cover, correct water pump and front seal installed; chain checked.",
       "summary": "New Scott Drake C5OZ-6019-B timing cover, GMB 125-1420P aluminum water pump and ARP 154-1504 bolts, ordered after the bearings. New front seal. Check chain wear.",
       "files": [
@@ -765,8 +765,8 @@
           "id": "order-timing-cover",
           "text": "Order a new timing cover",
           "detail": "After the bearing order.\n\nPicked: Scott Drake C5OZ-6019-B (Summit) and ARP 154-1504 bolts.",
-          "done": false,
-          "done_date": null,
+          "done": true,
+          "done_date": "2026-12-17",
           "est_min": 15,
           "est_guess": true,
           "needs_parts": [
@@ -780,8 +780,8 @@
           "id": "order-water-pump",
           "text": "Order a new cast-iron water pump that matches the vehicle",
           "detail": "Check: inlet side (driver or passenger) matches the lower radiator hose; length from the cover mounting face to the pulley face matches the old pump so the belts line up; standard rotation for V-belts, not the reverse-rotation serpentine pump; heater and bypass fittings and the fan/pulley bolt pattern. Order by exact vehicle and year; pumps for 1965-69 and 1970-up are often different.\n\nPicked: GMB 125-1420P (Summit). Aluminum, standard rotation, passenger-side inlet like the old pump.",
-          "done": false,
-          "done_date": null,
+          "done": true,
+          "done_date": "2026-12-17",
           "est_min": 15,
           "est_guess": true,
           "needs_parts": [
@@ -1202,8 +1202,8 @@
           "id": "order-after-measuring",
           "text": "After measuring: order the bearings, water pump and timing cover",
           "detail": "Same orders as in the bearings and front subprojects.",
-          "done": false,
-          "done_date": null,
+          "done": true,
+          "done_date": "2026-12-17",
           "est_min": 15,
           "est_guess": true,
           "needs_parts": [
@@ -1393,57 +1393,57 @@
     {
       "id": "main-bearings",
       "name": "Main bearings",
-      "status": "needed",
+      "status": "ordered",
       "qty": 1,
-      "vendor": "Summit Racing or JEGS",
-      "part_number": "Clevite MS-590P-10",
-      "price": null,
+      "vendor": "Summit Racing",
+      "part_number": "Clevite MS-590P-10 (Summit CLE-MS590P10)",
+      "price": 78.99,
       "url": "",
-      "notes": ".010 under: confirmed by the crank stamp and the micrometer (all mains 2.2390). Clevite P-Series tri-metal (JEGS 695-MS590P10). Alternatives: King MB529SI010 (bi-metal), Sealed Power 4125M10 (Summit SLP-4125M10). Order now."
+      "notes": "Summit order placed 2026-12-17; arriving Dec 18-22. .010 under: confirmed by the crank stamp and the micrometer (all mains 2.2390). Clevite P-Series tri-metal (JEGS 695-MS590P10). Alternatives: King MB529SI010 (bi-metal), Sealed Power 4125M10 (Summit SLP-4125M10)."
     },
     {
       "id": "rod-bearings",
       "name": "Rod bearings",
-      "status": "needed",
+      "status": "ordered",
       "qty": 1,
       "vendor": "Summit Racing",
       "part_number": "Clevite CB-634P-10(8) (Summit CLE-CB634P108)",
-      "price": null,
+      "price": 49.99,
       "url": "",
-      "notes": ".010 under, set of 8 (some listings are one pair). Clevite P-Series tri-metal, more forgiving of the slightly big rod journals. Alternative: King CR804SI010 (Summit KGB-CR804SI010). Rod journals measure about 2.115, roughly 0.001 in. big for this size, so Plastigage every rod."
+      "notes": "Summit order placed 2026-12-17; arriving Dec 18-22. .010 under, set of 8 (some listings are one pair). Clevite P-Series tri-metal, more forgiving of the slightly big rod journals. Alternative: King CR804SI010 (Summit KGB-CR804SI010). Rod journals measure about 2.115, roughly 0.001 in. big for this size, so Plastigage every rod."
     },
     {
       "id": "water-pump",
       "name": "Water pump, standard rotation, passenger-side inlet",
-      "status": "needed",
+      "status": "ordered",
       "qty": 1,
       "vendor": "Summit Racing",
-      "part_number": "GMB 125-1420P",
-      "price": null,
+      "part_number": "GMB 125-1420P (Summit GMB-125-1420P)",
+      "price": 77.99,
       "url": "https://www.summitracing.com/part/gmb-north-america/125-1420p/1056333",
-      "notes": "Aluminum, high-volume, passenger-side inlet, which matches the old pump's lower hose inlet (owner, 2026-12-17). Compare it to the old pump before installing."
+      "notes": "Summit order placed 2026-12-17; arriving Dec 18-22. Aluminum, high-volume, passenger-side inlet, which matches the old pump's lower hose inlet (owner, 2026-12-17). Compare it to the old pump before installing."
     },
     {
       "id": "cover-pump-bolt-kit",
       "name": "ARP timing cover and water pump bolt kit, SB Ford, hex",
-      "status": "needed",
+      "status": "ordered",
       "qty": 1,
       "vendor": "Summit Racing",
-      "part_number": "ARP 154-1504",
-      "price": null,
+      "part_number": "ARP 154-1504 (Summit ARP-154-1504)",
+      "price": 29.99,
       "url": "https://www.summitracing.com/part/arp/154-1504/202776",
-      "notes": "For an aluminum cover with an aluminum pump, which is this combination. A cast-iron pump would need ARP 154-1501 instead."
+      "notes": "Summit order placed 2026-12-17; arriving Dec 18-22. For an aluminum cover with an aluminum pump, which is this combination. A cast-iron pump would need ARP 154-1501 instead."
     },
     {
       "id": "timing-cover",
       "name": "Timing cover",
-      "status": "needed",
+      "status": "ordered",
       "qty": 1,
       "vendor": "Summit Racing",
-      "part_number": "Scott Drake C5OZ-6019-B",
-      "price": null,
+      "part_number": "Scott Drake C5OZ-6019-B (Summit SDK-C5OZ-6019-B)",
+      "price": 144.99,
       "url": "https://www.summitracing.com/part/scott-drake/c5oz-6019-b/2214749",
-      "notes": "Late-style (1968-73) aluminum cover for a cast-iron-style pump. Takes a bolt-on timing pointer: move the old one over or buy one (C2OZ-6023-B). The old cover is cracked, so a new one is required."
+      "notes": "Summit order placed 2026-12-17; arriving Dec 18-22. Late-style (1968-73) aluminum cover for a cast-iron-style pump. Takes a bolt-on timing pointer: move the old one over or buy one (C2OZ-6023-B). The old cover is cracked, so a new one is required."
     },
     {
       "id": "sandpaper-crocus",
@@ -1624,9 +1624,9 @@
     },
     {
       "id": "priming-tool",
-      "name": "Oil pump priming tool",
-      "status": "needed",
-      "notes": "Still needed. A steel rod that drops into the distributor hole and turns the oil pump's drive shaft; spin it with a drill until oil reaches all 16 rockers, so the new bearings aren't dry at first start. Mark the rotor before pulling the distributor. Spin it counterclockwise looking down (the distributor's direction); reverse the drill if no oil comes up in about 30 seconds."
+      "name": "Oil pump priming tool (Melling PT11, 1/4 in. hex)",
+      "status": "have",
+      "notes": "Ordered: Melling PT11 from Summit (MEL-PT11, $25.99); arriving Dec 18-22. A steel rod that drops into the distributor hole and turns the oil pump's drive shaft; spin it with a drill until oil reaches all 16 rockers, so the new bearings aren't dry at first start. Mark the rotor before pulling the distributor. Spin it counterclockwise looking down (the distributor's direction); reverse the drill if no oil comes up in about 30 seconds."
     },
     {
       "id": "engine-stand",
