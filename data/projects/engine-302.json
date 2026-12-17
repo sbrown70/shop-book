@@ -1098,8 +1098,8 @@
           "est_min": 15,
           "est_guess": true,
           "needs_parts": [
-            "zddp-additive",
-            "oil-filter-and-oil"
+            "oil-filter-and-oil",
+            "high-zinc-oil"
           ],
           "needs_tools": [],
           "confirm": false
@@ -1316,13 +1316,13 @@
     {
       "id": "zddp-additive",
       "name": "Lucas Engine Break-In Oil Additive (ZDDP), 16 oz",
-      "status": "in_cart",
+      "status": "skip",
       "qty": 1,
       "vendor": "Summit Racing",
       "part_number": "LUC-10063-1",
       "price": 15.99,
       "url": "",
-      "notes": "Recommended to reach free shipping; confirm it was added."
+      "notes": "Not needed: the owner has high-zinc oil (2026-12-17). Recommended to reach free shipping; confirm it was added."
     },
     {
       "id": "rear-main-seal",
@@ -1388,7 +1388,7 @@
       "part_number": "",
       "price": null,
       "url": "",
-      "notes": "Owner has them (confirmed 2026-12-17); oil brand and zinc content not recorded. Use high-zinc oil or a ZDDP additive (flat-tappet cam)."
+      "notes": "Owner has them (confirmed 2026-12-17); the oil is high-zinc. Use high-zinc oil or a ZDDP additive (flat-tappet cam)."
     },
     {
       "id": "main-bearings",
@@ -1525,13 +1525,13 @@
     {
       "id": "high-zinc-oil",
       "name": "High-zinc oil (e.g. Valvoline VR1)",
-      "status": "needed",
+      "status": "on_hand",
       "qty": 1,
       "vendor": "",
       "part_number": "",
       "price": null,
       "url": "",
-      "notes": "Suggested, optional: long-term alternative to adding ZDDP at every change."
+      "notes": "Owner has high-zinc oil (confirmed 2026-12-17); brand not recorded. Suggested, optional: long-term alternative to adding ZDDP at every change."
     },
     {
       "id": "gasket-maker-rtv",
