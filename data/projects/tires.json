@@ -1,7 +1,7 @@
 {
   "status": "active",
   "started": "2026-11-13",
-  "updated": "2026-11-13",
+  "updated": "2026-12-17",
   "links": [],
   "files": [],
   "tools": [],
@@ -63,14 +63,14 @@
         {
           "id": "valve-stems",
           "text": "Decide on new valve stems; have the shop put them in when mounting",
-          "done": false,
-          "done_date": null,
+          "done": true,
+          "done_date": "2026-12-17",
           "est_min": 5,
           "est_guess": true,
           "needs_parts": [],
           "needs_tools": [],
-          "confirm": true,
-          "detail": "Cheap, and the old rubber stems are probably hardened."
+          "confirm": false,
+          "detail": "Bought new valve stems; the shop puts them in when mounting."
         }
       ]
     },
@@ -179,13 +179,13 @@
     {
       "id": "valve-stems",
       "name": "Valve stems",
-      "status": "needed",
+      "status": "on_hand",
       "qty": 4,
       "vendor": "",
       "part_number": "",
       "price": null,
       "url": "",
-      "notes": "Shop usually supplies these at mounting."
+      "notes": "Owner has them (confirmed 2026-12-17). Shop puts them in at mounting."
     }
   ],
   "open_questions": [

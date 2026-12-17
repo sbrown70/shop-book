@@ -1388,6 +1388,36 @@
       "cost": null,
       "odometer": null,
       "task": null
+    },
+    {
+      "id": "2026-12-17-parts-picked",
+      "date": "2026-12-17",
+      "kind": "note",
+      "project": "engine-302",
+      "subproject": "front",
+      "area": "engine",
+      "title": "Picked the bearings, timing cover, water pump and bolts",
+      "text": "- **Main bearings:** Clevite MS-590P-10 (.010 under). Alternatives: King MB529SI010, Sealed Power 4125M10.\n- **Rod bearings:** Clevite CB-634P-10(8), set of 8 (Summit CLE-CB634P108). Alternative: King CR804SI010.\n- **Timing cover:** Scott Drake C5OZ-6019-B, the late-style (1968-73) aluminum cover. It takes a bolt-on timing pointer; check the 0 mark against the pointer at TDC after install.\n- **Water pump:** GMB 125-1420P, aluminum, standard rotation. Its inlet is on the passenger side, which matches the old pump.\n- **Bolts:** ARP 154-1504 hex kit, made for an aluminum cover with an aluminum pump (a cast-iron pump would need 154-1501).\n\nThe owner already has every engine tool on the list except the oil pump priming tool. Not ordered yet.",
+      "measurements": [],
+      "photos": [],
+      "cost": null,
+      "odometer": null,
+      "task": null
+    },
+    {
+      "id": "2026-12-17-wiring-parts-tools-on-hand",
+      "date": "2026-12-17",
+      "kind": "note",
+      "project": "wiring",
+      "subproject": "accessory-fuse-block",
+      "area": "electrical",
+      "title": "Wiring tools, RCA cables, flasher and fuses confirmed on hand",
+      "text": "The owner confirmed having the crimper, heat gun, multimeter and wire stripper, the RCA cables for the amp, the turn-signal flasher and the switched 12 V fuses.",
+      "measurements": [],
+      "photos": [],
+      "cost": null,
+      "odometer": null,
+      "task": null
     }
   ]
 }

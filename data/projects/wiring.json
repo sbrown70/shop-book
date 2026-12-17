@@ -7,7 +7,7 @@
   "summary": "The old add-on wiring has been removed and diagnosis of the factory circuits is underway, with the engine out of the car and the ignition switch and headlight switch out of the dash for testing. Found so far: a short to ground on circuit 11 (passenger front parking light), a turn-signal fault in the switch or its blue-pin connector, a heater fan switch that never grounds, and a loose unidentified solid-red wire at the starter relay. The install sheet is the current set of install steps and supersedes the guide's step-by-step section (which still describes a generic separate relay and a 30 A fuse); the guide's circuit plan, connection methods, parts and shopping list are current.",
   "next_step": "Sort out the driver front light's three wires, replace the blown primary switched 12 V fuse, then swap-test the turn-signal flasher using the removed hazard flasher.",
   "started": "2026-10-26",
-  "updated": "2026-11-14",
+  "updated": "2026-12-17",
   "links": [
     {
       "label": "Guide (Claude)",
@@ -1258,13 +1258,13 @@
     {
       "id": "rca-cables-head-unit-to",
       "name": "RCA cables (head unit to amp)",
-      "status": "needed",
+      "status": "on_hand",
       "qty": 1,
       "vendor": "Any audio store",
       "part_number": "",
       "price": null,
       "url": "",
-      "notes": "Not on Amazon list; buy where the amp came from. Purchase status unknown; set when confirmed."
+      "notes": "Owner has them (confirmed 2026-12-17)."
     },
     {
       "id": "replacement-1966-heater-fan-switch",
@@ -1307,7 +1307,7 @@
       "notes": "Buy after the swap test confirms. Match the old unit's number.",
       "id": "turn-signal-flasher",
       "name": "Turn-signal flasher, 1966 Mustang (thermal, 2-prong)",
-      "status": "needed",
+      "status": "installed",
       "qty": 1
     },
     {
@@ -1318,7 +1318,7 @@
       "notes": "The car's main switched 12 V fuse. Match the blown one's rating; get a spare.",
       "id": "hazard-circuit-fuse",
       "name": "Primary switched 12 V fuse (blew during driver-front testing)",
-      "status": "needed",
+      "status": "installed",
       "qty": 2
     },
     {
@@ -1337,26 +1337,26 @@
     {
       "id": "icrimp-ratcheting-crimper-22-10",
       "name": "iCrimp ratcheting crimper, 22-10 ga",
-      "status": "needed",
-      "notes": "Heat-shrink terminals. Optional: if not owned. Purchase status unknown; set when confirmed. Price checked Oct 29, 2026."
+      "status": "have",
+      "notes": "Heat-shrink terminals. Optional: if not owned. Price checked Oct 29, 2026. Owner has it (confirmed 2026-12-17)."
     },
     {
       "id": "seekone-heat-gun",
       "name": "SEEKONE heat gun",
-      "status": "needed",
-      "notes": "Heat-shrink. Optional: if not owned. Purchase status unknown; set when confirmed. Price checked Oct 29, 2026."
+      "status": "have",
+      "notes": "Heat-shrink. Optional: if not owned. Price checked Oct 29, 2026. Owner has it (confirmed 2026-12-17)."
     },
     {
       "id": "astroai-digital-multimeter",
       "name": "AstroAI digital multimeter",
-      "status": "needed",
-      "notes": "Testing. Optional: if not owned. Purchase status unknown; set when confirmed. Price checked Oct 29, 2026."
+      "status": "have",
+      "notes": "Testing. Optional: if not owned. Price checked Oct 29, 2026. Owner has it (confirmed 2026-12-17)."
     },
     {
       "id": "klein-11061-self-adjusting-wire",
       "name": "Klein 11061 self-adjusting wire stripper",
-      "status": "needed",
-      "notes": "Stripping. Optional: yes. Purchase status unknown; set when confirmed. Price checked Oct 29, 2026."
+      "status": "have",
+      "notes": "Stripping. Optional: yes. Price checked Oct 29, 2026. Owner has it (confirmed 2026-12-17)."
     }
   ],
   "specs": [],

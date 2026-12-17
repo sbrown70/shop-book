@@ -5,9 +5,9 @@
   "status": "active",
   "goal": "Replace the leaking rear main seal and refresh the bottom end (new main and rod bearings, water pump, timing cover) without a full rebuild, then put the engine back in the car.",
   "summary": "The 1968 302 (from a Fairlane) leaked at the rear main. A previous owner had siliconed the upper seal half into the block, so the crank has to come out. A chip also broke off the rear of the block while the old seal was being punched out. The engine is already out of the car (the C4 stays in) and torn down on a stand, waiting on parts. Heads, pistons, rods and cam stay in; cam timing returns exactly by going back together dot to dot. Since the crank is out anyway, the job grew to include new bearings, a water pump and a timing cover. On Oct 30 the crank was turned a couple of times with the chain off; a compression or leak-down test after reassembly will confirm no valves were bent. Merged from two chats: an earlier one (engine pull, chipped block) and a later one (bottom end).",
-  "next_step": "Order .010-under main and rod bearings, plus the timing cover, water pump, oil pump intermediate shaft, damper bolt, oil, filter and coolant. Meanwhile: knock down the crank burrs and clean it, clean the seal grooves, sand the JB Weld.",
+  "next_step": "Order Clevite .010-under bearings (MS-590P-10 mains, CB-634P-10(8) rods), the Scott Drake C5OZ-6019-B cover, GMB 125-1420P pump, ARP 154-1504 bolts and an oil pump priming tool, plus the oil pump intermediate shaft, damper bolt, oil, filter and coolant. Meanwhile: knock down the crank burrs and clean it, clean the seal grooves, sand the JB Weld.",
   "started": "2026-10-20",
-  "updated": "2026-11-13",
+  "updated": "2026-12-17",
   "links": [
     {
       "label": "Live guide (Claude)",
@@ -630,7 +630,7 @@
         {
           "id": "order-bearings",
           "text": "Order main and rod bearings in the size the measurements call for",
-          "detail": "Waiting on the micrometer.",
+          "detail": "Waiting on the micrometer.\n\nPicked: Clevite MS-590P-10 mains and CB-634P-10(8) rods. Alternatives: King MB529SI010 and CR804SI010.",
           "done": false,
           "done_date": null,
           "est_min": 15,
@@ -750,9 +750,9 @@
       "id": "front",
       "title": "Timing cover, water pump and timing set",
       "status": "blocked",
-      "blocked_by": "Water pump and timing cover not ordered yet. The old cover is cracked, so a new one is required.",
+      "blocked_by": "Water pump, timing cover and bolt kit picked but not ordered yet. The old cover is cracked, so a new one is required.",
       "goal": "New timing cover, correct water pump and front seal installed; chain checked.",
-      "summary": "New timing cover and cast-iron water pump, ordered after the bearings. New front seal. Check chain wear.",
+      "summary": "New Scott Drake C5OZ-6019-B timing cover, GMB 125-1420P aluminum water pump and ARP 154-1504 bolts, ordered after the bearings. New front seal. Check chain wear.",
       "files": [
         "files/engine-302/diagrams/03-timing-dots-dot-to-dot.png"
       ],
@@ -764,13 +764,14 @@
         {
           "id": "order-timing-cover",
           "text": "Order a new timing cover",
-          "detail": "After the bearing order.",
+          "detail": "After the bearing order.\n\nPicked: Scott Drake C5OZ-6019-B (Summit) and ARP 154-1504 bolts.",
           "done": false,
           "done_date": null,
           "est_min": 15,
           "est_guess": true,
           "needs_parts": [
-            "timing-cover"
+            "timing-cover",
+            "cover-pump-bolt-kit"
           ],
           "needs_tools": [],
           "confirm": false
@@ -778,7 +779,7 @@
         {
           "id": "order-water-pump",
           "text": "Order a new cast-iron water pump that matches the vehicle",
-          "detail": "Check: inlet side (driver or passenger) matches the lower radiator hose; length from the cover mounting face to the pulley face matches the old pump so the belts line up; standard rotation for V-belts, not the reverse-rotation serpentine pump; heater and bypass fittings and the fan/pulley bolt pattern. Order by exact vehicle and year; pumps for 1965-69 and 1970-up are often different.",
+          "detail": "Check: inlet side (driver or passenger) matches the lower radiator hose; length from the cover mounting face to the pulley face matches the old pump so the belts line up; standard rotation for V-belts, not the reverse-rotation serpentine pump; heater and bypass fittings and the fan/pulley bolt pattern. Order by exact vehicle and year; pumps for 1965-69 and 1970-up are often different.\n\nPicked: GMB 125-1420P (Summit). Aluminum, standard rotation, passenger-side inlet like the old pump.",
           "done": false,
           "done_date": null,
           "est_min": 15,
@@ -798,6 +799,20 @@
           "est_min": 15,
           "est_guess": true,
           "needs_parts": [],
+          "needs_tools": [],
+          "confirm": false
+        },
+        {
+          "id": "move-timing-pointer",
+          "text": "Move the bolt-on timing pointer from the old cover to the new one (or buy one if the old cover's pointer was cast in)",
+          "detail": "",
+          "done": false,
+          "done_date": null,
+          "est_min": 15,
+          "est_guess": true,
+          "needs_parts": [
+            "timing-cover"
+          ],
           "needs_tools": [],
           "confirm": false
         },
@@ -852,6 +867,20 @@
           "est_min": 15,
           "est_guess": true,
           "needs_parts": [],
+          "needs_tools": [],
+          "confirm": false
+        },
+        {
+          "id": "check-pointer-tdc",
+          "text": "With the new cover on, bring #1 to top dead center and check that the damper's 0 mark lines up with the pointer",
+          "detail": "",
+          "done": false,
+          "done_date": null,
+          "est_min": 20,
+          "est_guess": true,
+          "needs_parts": [
+            "timing-cover"
+          ],
           "needs_tools": [],
           "confirm": false
         }
@@ -1366,44 +1395,55 @@
       "name": "Main bearings",
       "status": "needed",
       "qty": 1,
-      "vendor": "",
-      "part_number": "",
+      "vendor": "Summit Racing or JEGS",
+      "part_number": "Clevite MS-590P-10",
       "price": null,
       "url": "",
-      "notes": ".010 under: confirmed by the crank stamp and the micrometer (all mains 2.2390). Order now."
+      "notes": ".010 under: confirmed by the crank stamp and the micrometer (all mains 2.2390). Clevite P-Series tri-metal (JEGS 695-MS590P10). Alternatives: King MB529SI010 (bi-metal), Sealed Power 4125M10 (Summit SLP-4125M10). Order now."
     },
     {
       "id": "rod-bearings",
       "name": "Rod bearings",
       "status": "needed",
       "qty": 1,
-      "vendor": "",
-      "part_number": "",
+      "vendor": "Summit Racing",
+      "part_number": "Clevite CB-634P-10(8) (Summit CLE-CB634P108)",
       "price": null,
       "url": "",
-      "notes": ".010 under. Rod journals measure about 2.115, roughly 0.001 in. big for this size, so Plastigage every rod."
+      "notes": ".010 under, set of 8 (some listings are one pair). Clevite P-Series tri-metal, more forgiving of the slightly big rod journals. Alternative: King CR804SI010 (Summit KGB-CR804SI010). Rod journals measure about 2.115, roughly 0.001 in. big for this size, so Plastigage every rod."
     },
     {
       "id": "water-pump",
-      "name": "Cast-iron water pump (standard rotation)",
+      "name": "Water pump, standard rotation, passenger-side inlet",
       "status": "needed",
       "qty": 1,
-      "vendor": "",
-      "part_number": "",
+      "vendor": "Summit Racing",
+      "part_number": "GMB 125-1420P",
       "price": null,
-      "url": "",
-      "notes": "Order after measuring the crank. Match inlet side, length, standard rotation, fittings; 1965-69 and 1970-up pumps often differ."
+      "url": "https://www.summitracing.com/part/gmb-north-america/125-1420p/1056333",
+      "notes": "Aluminum, high-volume, passenger-side inlet, which matches the old pump's lower hose inlet (owner, 2026-12-17). Compare it to the old pump before installing."
+    },
+    {
+      "id": "cover-pump-bolt-kit",
+      "name": "ARP timing cover and water pump bolt kit, SB Ford, hex",
+      "status": "needed",
+      "qty": 1,
+      "vendor": "Summit Racing",
+      "part_number": "ARP 154-1504",
+      "price": null,
+      "url": "https://www.summitracing.com/part/arp/154-1504/202776",
+      "notes": "For an aluminum cover with an aluminum pump, which is this combination. A cast-iron pump would need ARP 154-1501 instead."
     },
     {
       "id": "timing-cover",
       "name": "Timing cover",
       "status": "needed",
       "qty": 1,
-      "vendor": "",
-      "part_number": "",
+      "vendor": "Summit Racing",
+      "part_number": "Scott Drake C5OZ-6019-B",
       "price": null,
-      "url": "",
-      "notes": "Order after measuring the crank (after the bearing order). The old cover is cracked in one spot, so a new one is required."
+      "url": "https://www.summitracing.com/part/scott-drake/c5oz-6019-b/2214749",
+      "notes": "Late-style (1968-73) aluminum cover for a cast-iron-style pump. Takes a bolt-on timing pointer: move the old one over or buy one (C2OZ-6023-B). The old cover is cracked, so a new one is required."
     },
     {
       "id": "sandpaper-crocus",
@@ -1531,13 +1571,13 @@
     {
       "id": "torque-wrench",
       "name": "Torque wrench 10-90 ft-lb",
-      "status": "needed",
+      "status": "have",
       "notes": ""
     },
     {
       "id": "feeler-gauges",
       "name": "Feeler gauge set",
-      "status": "needed",
+      "status": "have",
       "notes": "Chosen over a $50 digital dial indicator for crank endplay."
     },
     {
@@ -1561,7 +1601,7 @@
     {
       "id": "flywheel-lock",
       "name": "Flywheel lock (or two bolts in the crank flange and a pry bar)",
-      "status": "needed",
+      "status": "have",
       "notes": "For the damper, cam and flywheel bolts."
     },
     {
@@ -1573,20 +1613,20 @@
     {
       "id": "scraper-pick-punch",
       "name": "Plastic scraper, brass pick, brass punch",
-      "status": "needed",
+      "status": "have",
       "notes": "For the seal groove and gaskets."
     },
     {
       "id": "paint-pen-punches",
       "name": "Paint pen, number punches",
-      "status": "needed",
+      "status": "have",
       "notes": "Marking caps, sprockets and the flywheel."
     },
     {
       "id": "priming-tool",
       "name": "Oil pump priming tool",
       "status": "needed",
-      "notes": "Before the first start."
+      "notes": "Still needed. A steel rod that drops into the distributor hole and turns the oil pump's drive shaft; spin it with a drill until oil reaches all 16 rockers, so the new bearings aren't dry at first start. Mark the rotor before pulling the distributor. Spin it counterclockwise looking down (the distributor's direction); reverse the drill if no oil comes up in about 30 seconds."
     },
     {
       "id": "engine-stand",
@@ -1597,7 +1637,7 @@
     {
       "id": "engine-hoist",
       "name": "Engine hoist, 2 ton",
-      "status": "needed",
+      "status": "have",
       "notes": "Needed again at reinstall. The earlier chat planned a Harbor Freight foldable or an AutoZone Loan-A-Tool loaner; how the pull was done is not recorded."
     },
     {

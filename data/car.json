@@ -1,7 +1,7 @@
 {
   "name": "1966 Mustang",
   "subtitle": "Blue · 302 V8 · C4 automatic",
-  "updated": "2026-11-14",
+  "updated": "2026-12-17",
   "sections": [
     {
       "id": "overview",
@@ -113,10 +113,15 @@
         },
         {
           "label": "Water pump",
-          "value": "Unknown",
-          "notes": "Old pump type; a new standard-rotation cast-iron pump is planned. Compare inlet side and length.",
-          "updated": "2026-11-13",
-          "history": []
+          "value": "Standard rotation, lower hose inlet on the passenger side",
+          "notes": "Old pump's material not recorded. Replacement picked: GMB 125-1420P (aluminum, passenger-side inlet), with ARP 154-1504 bolts.",
+          "updated": "2026-12-17",
+          "history": [
+            {
+              "date": "2026-12-17",
+              "value": "Unknown"
+            }
+          ]
         }
       ]
     },
