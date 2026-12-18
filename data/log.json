@@ -1573,6 +1573,21 @@
       "cost": null,
       "odometer": null,
       "task": "hazard-switch/decide-cigarette-lighter"
+    },
+    {
+      "id": "2026-12-17-heater-fan-switch-ordered",
+      "date": "2026-12-17",
+      "kind": "purchase",
+      "project": "wiring",
+      "subproject": "heater-fan-switch",
+      "area": "electrical",
+      "title": "Ordered the replacement heater fan switch",
+      "text": "Vendor, part number and price not recorded.",
+      "measurements": [],
+      "photos": [],
+      "cost": null,
+      "odometer": null,
+      "task": "heater-fan-switch/buy-a-replacement-1966-mustang-heater"
     }
   ]
 }

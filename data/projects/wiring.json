@@ -5,7 +5,7 @@
   "status": "active",
   "goal": "Remove the accessory wiring added in high school, fix the factory faults found along the way, and install a fused, relay-switched fuse block so the radio, amp and tach each get their own fused circuit.",
   "summary": "The old add-on wiring has been removed and diagnosis of the factory circuits is underway, with the engine out of the car and the ignition switch and headlight switch out of the dash for testing. Found so far: a short to ground on circuit 11 (passenger front parking light), a turn-signal fault in the switch or its blue-pin connector, a heater fan switch that never grounds, and a loose unidentified solid-red wire at the starter relay. The install sheet is the current set of install steps and supersedes the guide's step-by-step section (which still describes a generic separate relay and a 30 A fuse); the guide's circuit plan, connection methods, parts and shopping list are current.",
-  "next_step": "Order the heater fan switch. Then the electrical weekend: permanently mount and wire the relay and the 10 ga feed, make the shared ground point, reconnect the front light connectors and check the signals and brakes, put the dash back together, then the amp, radio and tach.",
+  "next_step": "Electrical weekend (heater fan switch ordered): permanently mount and wire the relay and the 10 ga feed, make the shared ground point, reconnect the front light connectors and check the signals and brakes, put the dash back together, then the amp, radio and tach.",
   "started": "2026-10-26",
   "updated": "2026-12-17",
   "links": [
@@ -588,15 +588,15 @@
       ],
       "notes": [
         "Don't run low or medium for long with the resistor outside the heater box; it relies on the blower's airflow for cooling.",
-        "2026-12-17: still not bought. Order it now so it can go in before the dash closes up."
+        "2026-12-17: ordered. Install it before the dash closes up if it's hard to reach otherwise."
       ],
       "tasks": [
         {
           "id": "buy-a-replacement-1966-mustang-heater",
           "text": "Buy a replacement 1966 Mustang heater fan switch",
-          "detail": "",
-          "done": false,
-          "done_date": null,
+          "detail": "Ordered 2026-12-17; vendor and part number not recorded.",
+          "done": true,
+          "done_date": "2026-12-17",
           "est_min": 15,
           "est_guess": true,
           "needs_parts": [
@@ -1310,7 +1310,7 @@
     {
       "id": "replacement-1966-heater-fan-switch",
       "name": "Replacement 1966 heater fan switch",
-      "status": "needed",
+      "status": "ordered",
       "qty": 1,
       "vendor": "TBD",
       "part_number": "",
