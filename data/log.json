@@ -1433,6 +1433,146 @@
       "cost": 407.94,
       "odometer": null,
       "task": "ordering/order-after-measuring"
+    },
+    {
+      "id": "2026-12-17-radio-power-check",
+      "date": "2026-12-17",
+      "kind": "finding",
+      "project": "wiring",
+      "subproject": "accessory-fuse-block",
+      "area": "electrical",
+      "title": "Radio powered and grounded at its plug, but its own speaker outputs are silent",
+      "text": "Head unit: Custom Autosound USA-5. With the radio on and showing a station, the plug read 12 V on the constant and switched pins and a good ground. A front speaker on the radio's own speaker leads only crackled when touched on, with no sound and no hiss between FM stations. Not resolved; the radio plays fine through the amp over the RCA outputs, which is the plan anyway. Lead colors from the label: orange = battery (memory), red = ignition through the filter/fuse box, black = ground, yellow = auto antenna; speakers green and blue (front), white and gray (rear), striped = −. The guide's generic table (yellow = memory, blue/white = remote) doesn't match this radio.",
+      "measurements": [
+        {
+          "what": "Constant (orange) pin",
+          "location": "radio plug",
+          "value": 12,
+          "unit": "V"
+        },
+        {
+          "what": "Switched (red) pin, key on",
+          "location": "radio plug",
+          "value": 12,
+          "unit": "V"
+        },
+        {
+          "what": "Ground pin",
+          "location": "radio plug",
+          "value": "pass",
+          "unit": ""
+        },
+        {
+          "what": "Hiss between FM stations, radio's own speaker leads",
+          "location": "front speaker",
+          "value": "none",
+          "unit": ""
+        }
+      ],
+      "photos": [
+        "files/photos/2026/2026-12-17-usa5-radio-label.jpg"
+      ],
+      "cost": null,
+      "odometer": null,
+      "task": null
+    },
+    {
+      "id": "2026-12-17-amp-bench-test",
+      "date": "2026-12-17",
+      "kind": "work",
+      "project": "wiring",
+      "subproject": "accessory-fuse-block",
+      "area": "electrical",
+      "title": "Amp bench test: radio plays through the amp to both dash speakers",
+      "text": "Phase Linear amp powered with +12V, REM jumpered for the test, GND, and RCA cables from the radio. Both front dash speakers (gold and silver leads) play from the amp, wired with matching polarity. Terminal order: +12V, REM, GND, LCH +, LCH −, RCH −, RCH +. Onboard fuse is a red 10 A blade. For the final install the turn-on comes from the radio's yellow auto-antenna lead.",
+      "measurements": [
+        {
+          "what": "Amp output to both dash speakers",
+          "location": "amp speaker terminals",
+          "value": "pass",
+          "unit": ""
+        }
+      ],
+      "photos": [
+        "files/photos/2026/2026-12-17-amp-terminals.jpg"
+      ],
+      "cost": null,
+      "odometer": null,
+      "task": null
+    },
+    {
+      "id": "2026-12-17-amp-ground-thump",
+      "date": "2026-12-17",
+      "kind": "incident",
+      "project": "wiring",
+      "subproject": "accessory-fuse-block",
+      "area": "electrical",
+      "title": "Steady thump from one speaker: amp grounded through the dash-light connector",
+      "text": "One speaker beat steadily like a metronome. The amp's ground had been plugged into the light-blue three-slot connector under the dash, which reads as ground only through the dash bulbs. Moving the amp ground to the body stopped it. Never use that connector as a ground: it goes to 12 V when the lights are on.",
+      "measurements": [],
+      "photos": [],
+      "cost": null,
+      "odometer": null,
+      "task": null
+    },
+    {
+      "id": "2026-12-17-dash-light-tap",
+      "date": "2026-12-17",
+      "kind": "finding",
+      "project": "wiring",
+      "subproject": "accessory-fuse-block",
+      "area": "electrical",
+      "title": "The three-slot plug under the dash is a spare tap on the dash-light feed",
+      "text": "Female three-slot connector on a light blue wire with a red or white stripe (likely Ford circuit 19, instrument lamps; general knowledge). Two slots were empty and one held a cut-off wire going nowhere, probably the old radio's dial light. It reads ground through the dash bulbs with the lights off. The tach light was test-connected to it and works, so it carries the dimmable dash-light feed. Pull the dead cut-off wire; use the free slots for the tach light and any added gauge lights.",
+      "measurements": [
+        {
+          "what": "Tach light from the spare slot",
+          "location": "three-slot dash-light connector",
+          "value": "pass",
+          "unit": ""
+        }
+      ],
+      "photos": [],
+      "cost": null,
+      "odometer": null,
+      "task": null
+    },
+    {
+      "id": "2026-12-17-relay-test-wired",
+      "date": "2026-12-17",
+      "kind": "work",
+      "project": "wiring",
+      "subproject": "accessory-fuse-block",
+      "area": "electrical",
+      "title": "Relay test-wired and mounted; all power checks pass",
+      "text": "Found a mounting spot for the Painless kit's relay, test-wired and mounted it, and confirmed everything has power when it should. Permanent wiring still to do. The relay's ground lead is a very short eyelet; ground it under the relay's own mounting screw to bare metal, or extend it with 18 AWG to the shared ground point. Painless's 70107 instruction sheet couldn't be checked from here; this is general practice.",
+      "measurements": [],
+      "photos": [],
+      "cost": null,
+      "odometer": null,
+      "task": null
+    },
+    {
+      "id": "2026-12-17-lighter-reconnected",
+      "date": "2026-12-17",
+      "kind": "work",
+      "project": "wiring",
+      "subproject": "hazard-switch",
+      "area": "electrical",
+      "title": "Cigarette lighter reconnected and working",
+      "text": "The lighter's constant-12 V feed, taped off since the hazard removal, is reconnected. The lighter works.",
+      "measurements": [
+        {
+          "what": "Cigarette lighter",
+          "location": "dash",
+          "value": "pass",
+          "unit": ""
+        }
+      ],
+      "photos": [],
+      "cost": null,
+      "odometer": null,
+      "task": "hazard-switch/decide-cigarette-lighter"
     }
   ]
 }

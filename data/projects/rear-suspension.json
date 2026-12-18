@@ -1,7 +1,7 @@
 {
   "status": "active",
   "started": "2026-11-13",
-  "updated": "2026-11-13",
+  "updated": "2026-12-17",
   "links": [],
   "files": [],
   "tools": [],
@@ -13,7 +13,7 @@
   "area": "suspension-steering",
   "goal": "New rear shocks and spring shackles installed and tightened at ride height, matching the new front shocks.",
   "summary": "The front shocks are already replaced. The rear shocks and shackles were put off for the engine and wiring projects. All the parts are on hand; this is just the labor. The car doesn't need to run for this, so it can be done while the engine is out. Do it at the same time as the tire swap, because the rear wheels have to come off anyway.",
-  "next_step": "Soak the rear shock nuts and shackle nuts with penetrating oil a day ahead, then get the rear on jack stands with the wheels off.",
+  "next_step": "Soak the rear shock nuts and shackle nuts with penetrating oil a day ahead, then get the rear on jack stands with the wheels off. Do the tires the same day: the wheels will be off anyway.",
   "subprojects": [
     {
       "id": "setup",

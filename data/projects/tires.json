@@ -85,7 +85,9 @@
         "check"
       ],
       "files": [],
-      "notes": [],
+      "notes": [
+        "Plan (2026-12-17): do the tires the same day as the rear shocks and shackles, while the rear wheels are off anyway."
+      ],
       "tasks": [
         {
           "id": "pull-wheels",

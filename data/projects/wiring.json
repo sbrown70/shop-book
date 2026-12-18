@@ -5,7 +5,7 @@
   "status": "active",
   "goal": "Remove the accessory wiring added in high school, fix the factory faults found along the way, and install a fused, relay-switched fuse block so the radio, amp and tach each get their own fused circuit.",
   "summary": "The old add-on wiring has been removed and diagnosis of the factory circuits is underway, with the engine out of the car and the ignition switch and headlight switch out of the dash for testing. Found so far: a short to ground on circuit 11 (passenger front parking light), a turn-signal fault in the switch or its blue-pin connector, a heater fan switch that never grounds, and a loose unidentified solid-red wire at the starter relay. The install sheet is the current set of install steps and supersedes the guide's step-by-step section (which still describes a generic separate relay and a 30 A fuse); the guide's circuit plan, connection methods, parts and shopping list are current.",
-  "next_step": "Sort out the driver front light's three wires, replace the blown primary switched 12 V fuse, then swap-test the turn-signal flasher using the removed hazard flasher.",
+  "next_step": "Order the heater fan switch. Then the electrical weekend: permanently mount and wire the relay and the 10 ga feed, make the shared ground point, reconnect the front light connectors and check the signals and brakes, put the dash back together, then the amp, radio and tach.",
   "started": "2026-10-26",
   "updated": "2026-12-17",
   "links": [
@@ -330,7 +330,7 @@
       "title": "Remove the emergency flasher (hazard) wiring",
       "status": "in_progress",
       "goal": "Hazard wiring, its always-hot feed and the hazard flasher removed, with the turn-signal, brake and lighter circuits left intact.",
-      "summary": "The hazard harness, board, hazard flasher and orange feed are all out of the car (by 2026-11-14). The constant-12 V lighter feed it was spliced into is taped off. Left: decide on the cigarette lighter and finish that wire, then check the turn signals, brake lights and lighter. Keep the hazard flasher for the turn-signal swap test.",
+      "summary": "The hazard harness, board, hazard flasher and orange feed are all out of the car (by 2026-11-14). The cigarette lighter is kept: its constant-12 V feed is reconnected and it works (2026-12-17). Left: check the turn signals and brake lights.",
       "blocked_by": "",
       "depends_on": [],
       "files": [
@@ -447,9 +447,9 @@
         {
           "id": "decide-cigarette-lighter",
           "text": "Decide whether to keep the cigarette lighter: reconnect its constant-12 V feed properly, or cap that wire with a heat-shrink end cap (tape is temporary)",
-          "detail": "The wire is always hot, so treat it as live.",
-          "done": false,
-          "done_date": null,
+          "detail": "Kept: the owner reconnected the lighter's constant-12 V feed and the lighter works.",
+          "done": true,
+          "done_date": "2026-12-17",
           "est_min": 20,
           "est_guess": true,
           "needs_parts": [],
@@ -459,7 +459,7 @@
         {
           "id": "check-after-hazard-removal",
           "text": "Check the turn signals (all four corners, both dash arrows), the brake lights and the cigarette lighter",
-          "detail": "",
+          "detail": "Cigarette lighter confirmed working 2026-12-17. Turn signals and brake lights still to check after the hazard removal.",
           "done": false,
           "done_date": null,
           "est_min": 20,
@@ -587,7 +587,8 @@
         "files/wiring/reference/diagnostic-log.md"
       ],
       "notes": [
-        "Don't run low or medium for long with the resistor outside the heater box; it relies on the blower's airflow for cooling."
+        "Don't run low or medium for long with the resistor outside the heater box; it relies on the blower's airflow for cooling.",
+        "2026-12-17: still not bought. Order it now so it can go in before the dash closes up."
       ],
       "tasks": [
         {
@@ -647,7 +648,7 @@
     {
       "id": "accessory-fuse-block",
       "title": "Wire in the fuse block and relay for the accessories",
-      "status": "todo",
+      "status": "in_progress",
       "goal": "Radio, amp and tach each on their own fused, relay-switched circuit.",
       "summary": "Painless CirKit Boss 70107 under the dash, fed through its breaker from the starter-relay battery stud, triggered from the accessory circuit; radio, amp and tach each on their own fuse.",
       "blocked_by": "",
@@ -665,7 +666,7 @@
       ],
       "notes": [
         "Follow the install sheet; the guide's step-by-step section (generic relay, 30 A fuse) is superseded. Never take the trigger from the pink coil feed.",
-        "2026-11-13: an unused switched 12 V wire under the dash, probably the factory radio feed, plus a three-prong plug that seemed to be for illumination. Details not in the chat export yet."
+        "2026-11-13: an unused switched 12 V wire under the dash (the old radio feed, since labeled by the owner) and a three-slot plug. 2026-12-17: the three-slot plug is a tap on the dash-light feed with nothing on it; the tach light now runs from it."
       ],
       "tasks": [
         {
@@ -691,19 +692,19 @@
         {
           "id": "identify-spare-switched-12v",
           "text": "Identify the unused switched 12 V wire under the dash (probably the factory radio feed): color, which key positions are hot, and which fuse feeds it",
-          "detail": "Found during the wiring work. If it is the factory radio feed, it could serve the head unit's switched lead, but the plan runs the radio from the fuse block. Label it or tape it off either way.",
-          "done": false,
-          "done_date": null,
+          "detail": "The owner found and labeled the old radio's switched power wire (by 2026-12-17). Its color, key positions and fuse weren't recorded. The radio runs from the fuse block instead.",
+          "done": true,
+          "done_date": "2026-12-17",
           "est_min": 30,
           "est_guess": true,
           "needs_parts": [],
           "needs_tools": [],
-          "confirm": true
+          "confirm": false
         },
         {
           "id": "mount-the-fuse-block-and-ground",
           "text": "Mount the fuse block and ground it",
-          "detail": "",
+          "detail": "2026-12-17: relay mounting spot chosen; relay test-wired and mounted, and everything powers when it should. Permanent wiring still to do.",
           "done": false,
           "done_date": null,
           "est_min": 90,
@@ -711,6 +712,32 @@
           "needs_parts": [
             "painless-cirkit-boss-70107-fuse"
           ],
+          "needs_tools": [],
+          "confirm": false
+        },
+        {
+          "id": "relay-permanent",
+          "text": "Permanently mount and wire the relay; ground its short eyelet lead under its mounting screw on bare metal, or extend it with 18 AWG to the shared ground point",
+          "detail": "The eyelet lead is too short to reach anywhere but the relay's own mount. It carries only the coil current (about 0.15 A), so a crimped, heat-shrunk extension is fine.",
+          "done": false,
+          "done_date": null,
+          "est_min": 45,
+          "est_guess": true,
+          "needs_parts": [
+            "18-gauge-gxl-wire-black"
+          ],
+          "needs_tools": [],
+          "confirm": false
+        },
+        {
+          "id": "shared-ground-point",
+          "text": "Make the shared under-dash ground point: bare metal on a dash support or brace, bolt + star washer, amp ring against the metal, then radio, relay and tach",
+          "detail": "Use an existing bolt into metal if there is one; otherwise drill into a thick brace (check behind first). Paint or grease over the finished joint. If the amp goes in the trunk, it grounds next to itself instead.",
+          "done": false,
+          "done_date": null,
+          "est_min": 45,
+          "est_guess": true,
+          "needs_parts": [],
           "needs_tools": [],
           "confirm": false
         },
@@ -750,7 +777,7 @@
         {
           "id": "wire-radio-memory-on-constant-switched",
           "text": "Wire radio (memory on constant, switched 5 A, illumination to the spare dash-light branch)",
-          "detail": "",
+          "detail": "Head unit is a Custom Autosound USA-5 (label on the back, see the 2026-12-17 photo). Leads: orange = battery/memory (constant), red = ignition (switched) through the inline filter and fuse box, black = ground, yellow = auto-antenna output. Speakers: green/green-black left front, blue/blue-black right front, white/white-black left rear, gray/gray-black right rear (solid = +, striped = −; never ground a striped lead). The label shows no illumination lead, so it probably doesn't need the dash-light feed. Ground it at the shared under-dash ground point.",
           "done": false,
           "done_date": null,
           "est_min": 90,
@@ -768,7 +795,7 @@
         {
           "id": "wire-tach-3-a-ignition-circuit",
           "text": "Wire tach (3 A ignition circuit, signal to coil -, light to dash-light branch, set to 8 cylinders)",
-          "detail": "",
+          "detail": "Tach leads (standard aftermarket colors; brand and label not confirmed): green = signal to coil −, red = switched 12 V (3 A), black = ground, white = light. The light is confirmed working from the spare slot of the light-blue dash-light connector (2026-12-17). The signal wire waits for the engine. Mounting spot not chosen yet.",
           "done": false,
           "done_date": null,
           "est_min": 90,
@@ -786,7 +813,7 @@
         {
           "id": "wire-amp-12-ga-from-a",
           "text": "Wire amp (12 ga from a 15 A constant circuit, 12 ga ground under 3 ft, turn-on from radio blue/white)",
-          "detail": "",
+          "detail": "2026-12-17 bench test: plays the radio over the RCA cables and drives both dash speakers. Amp terminals, top to bottom: +12V, REM, GND, LCH +, LCH −, RCH −, RCH + (the right channel is mirrored). Turn-on: the USA-5 has no blue/white remote lead; use its yellow auto-antenna lead (check it reads 12 V only with the radio on). Ground the amp to body metal, never to the light-blue dash-light connector (that made a steady thump).",
           "done": false,
           "done_date": null,
           "est_min": 90,
@@ -1034,7 +1061,9 @@
       "files": [
         "files/wiring/photos/headlight-switch-continuity-map.jpg"
       ],
-      "notes": [],
+      "notes": [
+        "If the heater fan switch is hard to reach with the dash together, install it before the instrument panel goes back in."
+      ],
       "tasks": [
         {
           "id": "reinstall-ignition-switch-and-key-cylinder",
@@ -1055,6 +1084,18 @@
           "done": false,
           "done_date": null,
           "est_min": 30,
+          "est_guess": true,
+          "needs_parts": [],
+          "needs_tools": [],
+          "confirm": false
+        },
+        {
+          "id": "reinstall-instrument-panel-ashtray",
+          "text": "Reinstall the instrument panel and ash tray",
+          "detail": "",
+          "done": false,
+          "done_date": null,
+          "est_min": 60,
           "est_guess": true,
           "needs_parts": [],
           "needs_tools": [],
@@ -1381,6 +1422,10 @@
     {
       "date": "2026-11-14",
       "text": "Remove the hazard (emergency flasher) system instead of restoring it. Not wanted, and removing it eliminates an always-hot circuit and the exposed live terminal. Keep the hazard flasher until the turn-signal swap test is done."
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Keep the cigarette lighter; its constant feed is reconnected."
     }
   ],
   "open_questions": [
@@ -1406,13 +1451,13 @@
     },
     {
       "text": "Is the amp's onboard blade fuse really red / 10 A?",
-      "resolved": false,
-      "answer": ""
+      "resolved": true,
+      "answer": "Yes: a red blade fuse stamped 10 (photo 2026-12-17)."
     },
     {
       "text": "What is the unused switched 12 V wire under the dash (factory radio feed?), and is the three-prong illumination plug the blue dash-light splitter with the spare branch, or something else?",
-      "resolved": false,
-      "answer": ""
+      "resolved": true,
+      "answer": "The switched wire is the old radio feed; the owner found and labeled it. The three-slot plug (light blue wire, red or white stripe) is a tap on the dash-light feed: it reads ground through the dash bulbs with the lights off, it lights the tach and dims with the knob, and nothing was on it (two slots empty, one cut-off wire, probably the old radio's dial light). It's not a ground."
     },
     {
       "text": "Is the driver front light miswired? It blinked with the hazard-corner (green-red) jumper; check whether the lever was in neutral.",
@@ -1426,8 +1471,8 @@
     },
     {
       "text": "Keep the cigarette lighter? Its constant-12 V feed is taped off under the dash.",
-      "resolved": false,
-      "answer": ""
+      "resolved": true,
+      "answer": "Kept. The feed is reconnected and the lighter works (2026-12-17)."
     }
   ],
   "sources": [

@@ -99,6 +99,16 @@ Next:
 - **Your uncle's pot wiring has been removed.** The motor's control wire is now on the resistor.
 - **Don't run low or medium for long with the resistor outside the heater box.** It relies on the blower's airflow for cooling.
 
+## Under-dash audio and accessory findings (2026-12-17)
+
+- **Three-slot plug = spare dash-light tap.** Light blue wire with a red or white stripe (likely Ford circuit 19, instrument lamps). Two slots empty, one cut-off wire going nowhere. It reads "ground" through the dash bulbs with the lights off. **Not a ground:** an amp grounded there made a steady thump. The tach light runs from it and works.
+- **Old radio switched feed:** found and labeled by the owner. Unused; the radio runs from the fuse block.
+- **Head unit (Custom Autosound USA-5):** orange = constant/memory, red = ignition through the inline filter/fuse box, black = ground, yellow = auto antenna (use it as the amp turn-on; there's no blue/white lead). Speakers: green and blue front, white and gray rear, striped = −. Powered and grounded at its plug, but its own speaker outputs gave no sound or hiss; it plays fine through the amp over RCA.
+- **Amp (Phase Linear):** terminals +12V, REM, GND, LCH +, LCH −, RCH −, RCH +. Red 10 A onboard fuse. Ground to body metal.
+- **Relay:** its ground lead is a very short eyelet. Ground it under the relay's mounting screw on bare metal, or extend it with 18 AWG to the shared ground point.
+- **Tach (standard colors, unconfirmed):** green signal (coil −), red switched 12 V, black ground, white light.
+- **Cigarette lighter:** kept; feed reconnected and working.
+
 ## General lessons
 
 - **Continuity tests are misleading wherever bulbs or motors are connected.** Cold filaments read close to 0 Ω, so pull bulbs or unplug loads first.

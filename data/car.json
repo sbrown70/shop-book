@@ -372,31 +372,41 @@
       "fields": [
         {
           "label": "Head unit",
-          "value": "Retro-style modern unit (planned)",
-          "notes": "Needs a constant memory feed and a switched feed.",
-          "updated": "2026-11-13",
-          "history": []
+          "value": "Custom Autosound USA-5 (Concours series)",
+          "notes": "Leads: orange = constant (memory), red = ignition through the inline filter/fuse box, black = ground, yellow = auto-antenna output (use as the amp turn-on). Has RCA outputs. Label photo: files/photos/2026/2026-12-17-usa5-radio-label.jpg.",
+          "updated": "2026-12-17",
+          "history": [
+            {
+              "date": "2026-12-17",
+              "value": "Retro-style modern unit (planned)"
+            }
+          ]
         },
         {
           "label": "Amplifier",
           "value": "Phase Linear UPA224, 2-channel, 120 W peak",
-          "notes": "Screw terminal strip; onboard blade fuse appears red / 10 A (verify).",
-          "updated": "2026-11-13",
+          "notes": "Screw terminal strip: +12V, REM, GND, LCH +, LCH −, RCH −, RCH +. Onboard fuse: red 10 A blade (confirmed 2026-12-17).",
+          "updated": "2026-12-17",
           "history": []
         },
         {
           "label": "Tachometer",
           "value": "Aftermarket, signal from coil negative",
-          "notes": "Set the cylinder selector to 8.",
-          "updated": "2026-11-13",
+          "notes": "Set the cylinder selector to 8. Leads (standard colors, not confirmed from a label): green signal, red switched 12 V, black ground, white light. Light runs from the dash-light tap.",
+          "updated": "2026-12-17",
           "history": []
         },
         {
           "label": "12 V socket",
-          "value": "Dropped from the plan",
-          "notes": "Cigarette-lighter socket removed from the plan.",
-          "updated": "2026-11-13",
-          "history": []
+          "value": "Cigarette lighter, kept",
+          "notes": "Constant-12 V feed reconnected after the hazard removal; works (2026-12-17).",
+          "updated": "2026-12-17",
+          "history": [
+            {
+              "date": "2026-12-17",
+              "value": "Dropped from the plan"
+            }
+          ]
         }
       ]
     },
