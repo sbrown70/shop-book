@@ -383,6 +383,13 @@
           ]
         },
         {
+          "label": "Dash speaker",
+          "value": "Ken Harrison SP-442, two units mounted together in the factory dash opening",
+          "notes": "Look worn; kept for now. Replacement idea: a dual-voice-coil 4x10 made for the 1964-66 Mustang dash. Measure stud spacing and depth first.",
+          "updated": "2026-12-17",
+          "history": []
+        },
+        {
           "label": "Amplifier",
           "value": "Phase Linear UPA224, 2-channel, 120 W peak",
           "notes": "Screw terminal strip: +12V, REM, GND, LCH +, LCH −, RCH −, RCH +. Onboard fuse: red 10 A blade (confirmed 2026-12-17).",

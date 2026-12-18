@@ -1588,6 +1588,21 @@
       "cost": null,
       "odometer": null,
       "task": "heater-fan-switch/buy-a-replacement-1966-mustang-heater"
+    },
+    {
+      "id": "2026-12-17-red-connectors-speaker-wire",
+      "date": "2026-12-17",
+      "kind": "purchase",
+      "project": "wiring",
+      "subproject": "accessory-fuse-block",
+      "area": "electrical",
+      "title": "Ordered red connectors and speaker wire; keeping the current dash speakers",
+      "text": "Ordered more red (22-16 AWG) heat-shrink butt connectors and female spades, and speaker wire. Decided to keep the existing Ken Harrison SP-442 dash speaker pair for now. If they're replaced later, the fit-for-this-setup choice is a dual-voice-coil 4x10 for the 1964-66 Mustang dash (e.g. Custom Autosound 3001DVC or RetroSound R-410N); a single-coil 4x10 like the BOSS BRS410 only plays one channel.",
+      "measurements": [],
+      "photos": [],
+      "cost": null,
+      "odometer": null,
+      "task": null
     }
   ]
 }

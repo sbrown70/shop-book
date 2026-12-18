@@ -1372,6 +1372,28 @@
       "name": "Emergency flasher switch, 1965–66 Mustang",
       "status": "skip",
       "qty": 1
+    },
+    {
+      "id": "red-heat-shrink-butt-spade",
+      "name": "Red (22-16 AWG) heat-shrink butt connectors and female spades",
+      "status": "ordered",
+      "qty": 1,
+      "vendor": "Amazon",
+      "part_number": "",
+      "price": null,
+      "url": "",
+      "notes": "For the 18 AWG runs: relay ground extension, tach, amp turn-on, speaker leads. Brand and count not recorded."
+    },
+    {
+      "id": "speaker-wire",
+      "name": "Speaker wire, amp to dash speaker",
+      "status": "ordered",
+      "qty": 1,
+      "vendor": "Amazon",
+      "part_number": "",
+      "price": null,
+      "url": "",
+      "notes": "Gauge and length not recorded; 16 or 18 AWG copper is right."
     }
   ],
   "tools": [
